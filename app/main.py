@@ -4,7 +4,7 @@ from flask import Flask, render_template, jsonify, request
 
 app = Flask(__name__)
 DATA_FILE = os.path.join(os.path.dirname(__file__), 'data', 'students.json')
-MSSV_ENV = os.getenv('MSSV', '2412111014')
+MSSV_ENV = os.getenv('MSSV', '2412111059')
 
 def read_data():
     if not os.path.exists(DATA_FILE):

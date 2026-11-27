@@ -1,1 +1,1 @@
-# DG1 – Nguyen Hoang Cong – 2412111014
+# DG1 – Nguyen Thi Khanh Linh – 2412111059
